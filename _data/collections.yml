@@ -23,10 +23,6 @@
   name: TLR signalling (Oda and Kitano 2006)
   path: /tlr/
   accent: "#587d50"
-- id: neuroinflammation
-  name: Neuroinflammation (MINERVA set)
-  path: /neuroinflammation/
-  accent: "#2f8176"
 - id: minerva-zip
   name: MINERVA zip (read and packed back)
   path: /minerva-zip/
